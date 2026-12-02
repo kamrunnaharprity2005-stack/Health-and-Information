@@ -41,21 +41,17 @@ The goal of this app is to give users simple health guidance and general knowled
 |:---:|:---:|:---:|
 | <img width="200" height="400" alt="home page" src="https://github.com/user-attachments/assets/192185e7-0595-4ac5-ac7f-173083bb5eaf" /> | <img width="200" height="400" alt="health" src="https://github.com/user-attachments/assets/14e311af-fb2a-4f76-9ff0-479f0e4f7908" /> | <img width="200" height="400" alt="bmi 2" src="https://github.com/user-attachments/assets/252e6ee8-310d-4136-9c5c-802e2ce7e086" /> |
 
-| calary needed | diet plan | 
+| calary needed | diet plan (part 1)| diet plan (part 2) |
 |:---:|:---:|:---:|
- | <img width="200" height="400" alt="bmi 3" src="https://github.com/user-attachments/assets/2c086264-8189-47e7-8a61-0ca4e9f9e612" /> |   |
+ | <img width="200" height="400" alt="bmi 3" src="https://github.com/user-attachments/assets/04ab88cd-c465-40b0-8ed2-675310534d32" /> | <img width="200" height="400" alt="bmi 4" src="https://github.com/user-attachments/assets/4261d5fa-a865-4f0e-81bd-5b683756a782" /> | <img width="200" height="400" alt="bmi 5" src="https://github.com/user-attachments/assets/0454df2a-a13d-401e-ab7e-2221be8e6ee8" /> |
 
-| calary needed | diet plan | BMI Calculator |
-|:---:|:---:|:---:|
-<img width="142" height="310" alt="bmi 5" src="https://github.com/user-attachments/assets/5e04c02e-98ba-447b-937b-9646ac9f151c" /> | 
-
-|  | 7-Day Diet Plan | Disease Details |
-|:---:|:---:|:---:|
-| ![Diet](screenshots/diet.png) | ![Plan](screenshots/diet_plan.png) | ![Disease](screenshots/disease.png) |
-
-| Countries | Country Topics | Food List | Food Details |
+| Health page | Disease Details (kidney) | Disease Details (blood pressure 1) | Disease Details (blood pressure 1) |
 |:---:|:---:|:---:|:---:|
-| ![Countries](screenshots/countries.png) | ![Topics](screenshots/topics.png) | ![Food](screenshots/food_list.png) | ![Details](screenshots/food_details.png) |
+|  <img width="200" height="400" alt="health" src="https://github.com/user-attachments/assets/14e311af-fb2a-4f76-9ff0-479f0e4f7908" /> | <img width="200" height="400" alt="disease details" src="https://github.com/user-attachments/assets/0fec6458-4d05-4e01-a82c-507611bf5770" /> | <img width="144" height="310" alt="blood presser 1" src="https://github.com/user-attachments/assets/92b4d0a2-6940-4c90-9723-b79aab7114e1" /> | <img width="140" height="309" alt="blood pressure 2" src="https://github.com/user-attachments/assets/c1885dc4-f2cb-4974-a2ef-f43b43f7dcc7" /> |
+
+| Countries | Country Topics | Food List(part 1) | Food List(part 2) |  Food Details |
+|:---:|:---:|:---:|:---:|
+| <img width="200" height="400" alt="country" src="https://github.com/user-attachments/assets/c6224501-7df0-413c-a3ca-0eb26f9a79fd" /> | <img width="200" height="400" alt="country topic" src="https://github.com/user-attachments/assets/8cb9d1b1-faa3-4a41-9ce8-f228fb06fc2e" /> | <img width="200" height="400" alt="food list 1" src="https://github.com/user-attachments/assets/6aae80b7-7e57-4652-b3c4-f5a5123438bf" /> | <img width="200" height="400" alt="food list 2" src="https://github.com/user-attachments/assets/524b0c4d-be48-4a91-a9aa-51e57b86b5f4" /> | <img width="200" height="400" alt="food details 1" src="https://github.com/user-attachments/assets/e993b023-463c-4355-a3ce-8bcfaa970a08" /> |
 
 ## Workflow
 
