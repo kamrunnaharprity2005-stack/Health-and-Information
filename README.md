@@ -3,9 +3,8 @@
 
 A Flutter mobile app with two parts in one place: a **Health** section (BMI calculator, calorie and diet plan, and guides for common diseases) and an **Information** section (countries, their food, dress, culture, festivals and more).
 
-<p align="center">
-  <img src="screenshots/home.png" alt="Home Screen" width="250"/>
-</p>
+<img width="143" height="207" alt="home page" src="https://github.com/user-attachments/assets/1358adac-1057-449a-b207-5f3c0306a59d" />
+
 
 ## Objective
 
