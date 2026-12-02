@@ -43,7 +43,7 @@ The goal of this app is to give users simple health guidance and general knowled
 
 | calary needed | diet plan | 
 |:---:|:---:|:---:|
- | <img width="200" height="400" alt="bmi 3" src="https://github.com/user-attachments/assets/2c086264-8189-47e7-8a61-0ca4e9f9e612" /> | <img width="200" height="400" alt="bmi 4" src="https://github.com/user-attachments/assets/a1cb2b32-8c2b-40d5-a7d7-164917a76ffd" /> |
+ | <img width="200" height="400" alt="bmi 3" src="https://github.com/user-attachments/assets/2c086264-8189-47e7-8a61-0ca4e9f9e612" /> |   |
 
 | calary needed | diet plan | BMI Calculator |
 |:---:|:---:|:---:|
