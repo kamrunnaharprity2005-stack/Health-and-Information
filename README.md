@@ -50,7 +50,7 @@ The goal of this app is to give users simple health guidance and general knowled
 |  <img width="200" height="400" alt="health" src="https://github.com/user-attachments/assets/14e311af-fb2a-4f76-9ff0-479f0e4f7908" /> | <img width="200" height="400" alt="disease details" src="https://github.com/user-attachments/assets/0fec6458-4d05-4e01-a82c-507611bf5770" /> | <img width="144" height="310" alt="blood presser 1" src="https://github.com/user-attachments/assets/92b4d0a2-6940-4c90-9723-b79aab7114e1" /> | <img width="140" height="309" alt="blood pressure 2" src="https://github.com/user-attachments/assets/c1885dc4-f2cb-4974-a2ef-f43b43f7dcc7" /> |
 
 | Countries | Country Topics | Food List(part 1) | Food List(part 2) |  Food Details |
-|:---:|:---:|:---:|:---:|
+|:---:|:---:|:---:|:---:|:---:|
 | <img width="200" height="400" alt="country" src="https://github.com/user-attachments/assets/c6224501-7df0-413c-a3ca-0eb26f9a79fd" /> | <img width="200" height="400" alt="country topic" src="https://github.com/user-attachments/assets/8cb9d1b1-faa3-4a41-9ce8-f228fb06fc2e" /> | <img width="200" height="400" alt="food list 1" src="https://github.com/user-attachments/assets/6aae80b7-7e57-4652-b3c4-f5a5123438bf" /> | <img width="200" height="400" alt="food list 2" src="https://github.com/user-attachments/assets/524b0c4d-be48-4a91-a9aa-51e57b86b5f4" /> | <img width="200" height="400" alt="food details 1" src="https://github.com/user-attachments/assets/e993b023-463c-4355-a3ce-8bcfaa970a08" /> |
 
 ## Workflow
