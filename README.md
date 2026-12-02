@@ -40,9 +40,14 @@ The goal of this app is to give users simple health guidance and general knowled
 | Home | Health | BMI Calculator |
 |:---:|:---:|:---:|
 | <img width="200" height="400" alt="home page" src="https://github.com/user-attachments/assets/192185e7-0595-4ac5-ac7f-173083bb5eaf" /> | <img width="200" height="400" alt="health" src="https://github.com/user-attachments/assets/14e311af-fb2a-4f76-9ff0-479f0e4f7908" /> | <img width="200" height="400" alt="bmi 2" src="https://github.com/user-attachments/assets/252e6ee8-310d-4136-9c5c-802e2ce7e086" /> |
-| Home | Health | BMI Calculator |
+
+| calary needed | diet plan | BMI Calculator |
 |:---:|:---:|:---:|
-<img width="143" height="317" alt="bmi 1" src="https://github.com/user-attachments/assets/f4038308-ea4b-4d96-b608-0e1e5626cb8c" /> | <img width="143" height="314" alt="bmi 3" src="https://github.com/user-attachments/assets/2c086264-8189-47e7-8a61-0ca4e9f9e612" /> | <img width="141" height="311" alt="bmi 4" src="https://github.com/user-attachments/assets/a1cb2b32-8c2b-40d5-a7d7-164917a76ffd" /> | <img width="142" height="310" alt="bmi 5" src="https://github.com/user-attachments/assets/5e04c02e-98ba-447b-937b-9646ac9f151c" /> | 
+<img width="200" height="400" alt="bmi 1" src="https://github.com/user-attachments/assets/f4038308-ea4b-4d96-b608-0e1e5626cb8c" /> | <img width="200" height="400" alt="bmi 3" src="https://github.com/user-attachments/assets/2c086264-8189-47e7-8a61-0ca4e9f9e612" /> | <img width="200" height="400" alt="bmi 4" src="https://github.com/user-attachments/assets/a1cb2b32-8c2b-40d5-a7d7-164917a76ffd" /> |
+
+| calary needed | diet plan | BMI Calculator |
+|:---:|:---:|:---:|
+<img width="142" height="310" alt="bmi 5" src="https://github.com/user-attachments/assets/5e04c02e-98ba-447b-937b-9646ac9f151c" /> | 
 
 |  | 7-Day Diet Plan | Disease Details |
 |:---:|:---:|:---:|
