@@ -38,12 +38,10 @@ The goal of this app is to give users simple health guidance and general knowled
 ## Screenshots
 
 | Home | Health | BMI Calculator |
-|:---:|:---:|:---:|
-| <img width="143" height="207" alt="home page" src="https://github.com/user-attachments/assets/192185e7-0595-4ac5-ac7f-173083bb5eaf" />
- | <img width="137" height="298" alt="health" src="https://github.com/user-attachments/assets/14e311af-fb2a-4f76-9ff0-479f0e4f7908" /> 
- | <img width="145" height="314" alt="bmi 2" src="https://github.com/user-attachments/assets/252e6ee8-310d-4136-9c5c-802e2ce7e086" /> | <img width="143" height="317" alt="bmi 1" src="https://github.com/user-attachments/assets/f4038308-ea4b-4d96-b608-0e1e5626cb8c" /> | <img width="143" height="314" alt="bmi 3" src="https://github.com/user-attachments/assets/2c086264-8189-47e7-8a61-0ca4e9f9e612" /> | <img width="141" height="311" alt="bmi 4" src="https://github.com/user-attachments/assets/a1cb2b32-8c2b-40d5-a7d7-164917a76ffd" /> | <img width="142" height="310" alt="bmi 5" src="https://github.com/user-attachments/assets/5e04c02e-98ba-447b-937b-9646ac9f151c" /> | 
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| <img width="143" height="207" alt="home page" src="https://github.com/user-attachments/assets/192185e7-0595-4ac5-ac7f-173083bb5eaf" /> | <img width="137" height="298" alt="health" src="https://github.com/user-attachments/assets/14e311af-fb2a-4f76-9ff0-479f0e4f7908" /> | <img width="145" height="314" alt="bmi 2" src="https://github.com/user-attachments/assets/252e6ee8-310d-4136-9c5c-802e2ce7e086" /> | <img width="143" height="317" alt="bmi 1" src="https://github.com/user-attachments/assets/f4038308-ea4b-4d96-b608-0e1e5626cb8c" /> | <img width="143" height="314" alt="bmi 3" src="https://github.com/user-attachments/assets/2c086264-8189-47e7-8a61-0ca4e9f9e612" /> | <img width="141" height="311" alt="bmi 4" src="https://github.com/user-attachments/assets/a1cb2b32-8c2b-40d5-a7d7-164917a76ffd" /> | <img width="142" height="310" alt="bmi 5" src="https://github.com/user-attachments/assets/5e04c02e-98ba-447b-937b-9646ac9f151c" /> | 
 
-| Diet Suggestions | 7-Day Diet Plan | Disease Details |
+|  | 7-Day Diet Plan | Disease Details |
 |:---:|:---:|:---:|
 | ![Diet](screenshots/diet.png) | ![Plan](screenshots/diet_plan.png) | ![Disease](screenshots/disease.png) |
 
@@ -57,6 +55,8 @@ The goal of this app is to give users simple health guidance and general knowled
 2. Choose **Health** or **Information**.
 3. **Health:** open BMI to get your BMI, calories and diet plan, or open a disease to read its guide.
 4. **Information:** choose a country, then a topic such as Food, then an item to see its details.
+   <img width="359" height="344" alt="workflow (health)" src="https://github.com/user-attachments/assets/cfbb86bc-587b-440d-9978-5d77f950d9fb" />
+
 
 ## Project Structure
 
