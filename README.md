@@ -1,4 +1,4 @@
-[README.md (health & info).md](https://github.com/user-attachments/files/35748087/README.md.health.info.md)
+
 # Health & Information App
 
 A Flutter mobile app with two parts in one place: a **Health** section (BMI calculator, calorie and diet plan, and guides for common diseases) and an **Information** section (countries, their food, dress, culture, festivals and more).
